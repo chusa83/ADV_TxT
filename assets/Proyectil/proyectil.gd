@@ -5,7 +5,7 @@ const VOCALES = "aeiou"
 # Círculo dibujado alrededor de la vocal: diámetro, color de relleno y borde tenue.
 # Un círculo no tiene orientación, así que no importa que el disparo no gire.
 const CIRCULO = Vector2(15, 15)  # impar, para que la letra quede justo al centro
-const COLOR_FONDO = Color(0.051, 0.055, 0.133)
+const COLOR_FONDO = Color(0.024, 0.027, 0.067)
 const COLOR_BORDE = Color(1, 1, 1, 0.3)
 # La fuente 5x7 a 16 px se dibuja a escala 1 (nítida) y sus minúsculas miden 5x5 px,
 # pero no quedan en el centro de su Label. Estos ajustes (medidos en pantalla) las
