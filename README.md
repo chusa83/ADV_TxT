@@ -5,16 +5,25 @@ Juego que mezcla Asteroids y snake dentro de un poema. Los asteroides son estrof
 ## Estado actual
 
 - Motor: Godot 4.8 (migrado desde Godot 3.x en diciembre de 2026).
-- Implementado: nave con inercia y disparo, mapa que se envuelve en los bordes, estrofas que se rompen en fragmentos, contador de letras básico, vidas y pantalla de muerte, menú, controles y créditos.
-- Pendiente: cola tipo snake, niveles ligados a los versos del poema destino, jefe final, carga de estrofas desde los CSV.
+- Implementado: nave con inercia y disparo, mapa que se envuelve en los bordes, estrofas que se rompen en versos, contador de letras básico, vidas y pantalla de muerte, menú, controles, bibliografía y créditos.
+- Pendiente: cola tipo snake, niveles ligados a los versos del poema destino, jefe final.
 
 ## Estructura
 
 - `Inicio.tscn`: escena principal (menú).
 - `Game.tscn`, `level.gd`: partida y generación de estrofas.
-- `assets/Asteroides/`: estrofas (`Meteoros/`), fragmentos (`Pedazos/`) y textos fuente (`textos/`).
+- `assets/Asteroides/Estrofa.tscn`, `estrofa.gd`: estrofa que flota como asteroide y se rompe en sus versos.
+- `assets/Asteroides/textos/estrofas.csv`: las estrofas y sus datos bibliográficos (ver abajo).
+- `Corpus.gd`: autoload que lee el CSV; lo usan la partida y `Bibliografia.tscn`.
 - `assets/Asteroides/textos/Poema ADV_TxT.txt`: poema destino.
 - `assets/personaje/`, `assets/Proyectil/`: nave y disparo. Los `.xcf` son los originales de GIMP.
+
+## Agregar estrofas
+
+Agregar una fila a `assets/Asteroides/textos/estrofas.csv` con las columnas:
+
+- `texto`: la estrofa, con ` / ` entre versos. Cada verso es un fragmento al romperla.
+- `autor`, `titulo` (del poema), `obra` (libro), `anio`, `traduccion`: aparecen en la pantalla de bibliografía. Los campos vacíos se omiten.
 
 ## Ejecutar
 

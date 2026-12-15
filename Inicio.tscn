@@ -129,6 +129,36 @@ text = "Controles"
 align = 1
 valign = 1
 
+[node name="BtnBibliografia" type="Button" parent="Menu/HBoxContainer/VBoxContainer"]
+offset_top = 127.0
+offset_right = 400.0
+offset_bottom = 175.0
+custom_minimum_size = Vector2(126, 48)
+flat = true
+clip_text = true
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Label" type="Label" parent="Menu/HBoxContainer/VBoxContainer/BtnBibliografia"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -140.0
+offset_top = -26.0
+offset_right = 140.0
+offset_bottom = 25.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 48
+text = "Bibliografía"
+align = 1
+valign = 1
+
 [node name="BtnControles2" type="Button" parent="Menu/HBoxContainer/VBoxContainer"]
 offset_top = 127.0
 offset_right = 400.0
@@ -170,4 +200,5 @@ anims/FadeIn = ExtResource("6")
 
 [connection signal="pressed" from="Menu/HBoxContainer/VBoxContainer/BtnInicio" to="." method="_on_BtnInicio_pressed"]
 [connection signal="pressed" from="Menu/HBoxContainer/VBoxContainer/BtnControles" to="." method="_on_BtnControles_pressed"]
+[connection signal="pressed" from="Menu/HBoxContainer/VBoxContainer/BtnBibliografia" to="." method="_on_BtnBibliografia_pressed"]
 [connection signal="pressed" from="Menu/HBoxContainer/VBoxContainer/BtnControles2" to="." method="_on_BtnCreditos_pressed"]

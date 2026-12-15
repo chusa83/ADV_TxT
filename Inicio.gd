@@ -23,6 +23,9 @@ func _on_BtnInicio_pressed():
 	get_tree().change_scene_to_file('res://Game.tscn')
 	pass # replace with function body
 
+func _on_BtnBibliografia_pressed():
+	get_tree().change_scene_to_file('res://Bibliografia.tscn')
+
 func _on_BtnCreditos_pressed():
 	get_tree().change_scene_to_file('res://Credits.tscn')
 	pass # replace with function body

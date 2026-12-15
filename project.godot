@@ -14,6 +14,10 @@ config/name="TxT_Adv"
 run/main_scene="res://Inicio.tscn"
 config/icon="res://icon.png"
 
+[autoload]
+
+Corpus="*res://Corpus.gd"
+
 [display]
 
 window/size/viewport_width=800

@@ -1,15 +1,6 @@
 extends Node2D
 
-var meteoros = [
-	preload("res://assets/Asteroides/Meteoros/Meteoro1.tscn"),
-	preload("res://assets/Asteroides/Meteoros/Meteoro2.tscn"),
-	preload("res://assets/Asteroides/Meteoros/Meteoro3.tscn"),
-	preload("res://assets/Asteroides/Meteoros/Meteoro4.tscn"),
-	preload("res://assets/Asteroides/Meteoros/Meteoro5.tscn"),
-	preload("res://assets/Asteroides/Meteoros/Meteoro6.tscn"),
-	preload("res://assets/Asteroides/Meteoros/Meteoro7.tscn"),
-	preload("res://assets/Asteroides/Meteoros/Meteoro8.tscn"),
-]
+const ESTROFA = preload("res://assets/Asteroides/Estrofa.tscn")
 
 @onready var jugador = get_tree().current_scene.find_child("jugador")
 
@@ -25,7 +16,8 @@ func _process(_delta):
 		var avoid = jugador.position
 		var viewport = get_viewport().get_visible_rect().size
 		for i in range(level*meteorospornivel):
-			var child = meteoros.pick_random().instantiate()
+			var child = ESTROFA.instantiate()
+			child.versos = Corpus.estrofas.pick_random()["versos"]
 			var where = avoid
 			while (where-avoid).length() <= saferadius:
 				where.x = randf_range(0, viewport.x)
