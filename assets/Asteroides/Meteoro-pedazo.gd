@@ -4,19 +4,19 @@ extends "res://Weightless.gd"
 # var a = 2
 # var b = "textvar"
 signal punto
-onready var puntaje = get_node("/root/Game/UI/Label")
+@onready var puntaje = get_node("/root/Game/UI/Label")
 signal explode
 
 func _ready():
 	# Called when the node is added to the scene for the first time.
 	# Initialization here
-	connect("explode", self, "_explode")
-	print(puntaje)
+	explode.connect(_explode, CONNECT_DEFERRED)
 	pass
 
 
 func _explode():
-	print("olas")
+	if is_queued_for_deletion():
+		return
 	#emit_signal("punto")
 	puntaje._punto()
 	queue_free()

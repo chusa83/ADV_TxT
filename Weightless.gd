@@ -1,7 +1,7 @@
 extends RigidBody2D
 
-onready var estrofa = get_node("Estrofa")
-onready var viewport = get_viewport().get_visible_rect().size
+@onready var estrofa = get_node_or_null("Estrofa")
+@onready var viewport = get_viewport().get_visible_rect().size
 
 func _integrate_forces(state):
 	if !estrofa: estrofa = get_node("Texto")

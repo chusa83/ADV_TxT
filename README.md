@@ -4,7 +4,7 @@ Juego que mezcla Asteroids y snake dentro de un poema. Los asteroides son estrof
 
 ## Estado actual
 
-- Motor: Godot 3.x (`config_version=4`).
+- Motor: Godot 4.8 (migrado desde Godot 3.x en diciembre de 2026).
 - Implementado: nave con inercia y disparo, mapa que se envuelve en los bordes, estrofas que se rompen en fragmentos, contador de letras básico, vidas y pantalla de muerte, menú, controles y créditos.
 - Pendiente: cola tipo snake, niveles ligados a los versos del poema destino, jefe final, carga de estrofas desde los CSV.
 
@@ -15,10 +15,9 @@ Juego que mezcla Asteroids y snake dentro de un poema. Los asteroides son estrof
 - `assets/Asteroides/`: estrofas (`Meteoros/`), fragmentos (`Pedazos/`) y textos fuente (`textos/`).
 - `assets/Asteroides/textos/Poema ADV_TxT.txt`: poema destino.
 - `assets/personaje/`, `assets/Proyectil/`: nave y disparo. Los `.xcf` son los originales de GIMP.
-- `addons/`: plugins de terceros (TexturePacker importer, Tiled importer, BitmapFontCutter), cada uno con su licencia.
 
 ## Ejecutar
 
-Abrir `project.godot` con Godot 3.x y ejecutar la escena principal.
+Abrir `project.godot` con Godot 4.8 o posterior y ejecutar la escena principal.
 
 Los ejecutables exportados no se versionan. Se publican como GitHub Releases.

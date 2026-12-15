@@ -1,24 +1,24 @@
-[gd_scene load_steps=7 format=2]
+[gd_scene format=3]
 
-[ext_resource path="res://Controles.gd" type="Script" id=1]
-[ext_resource path="res://assets/Background/background.png" type="Texture" id=2]
-[ext_resource path="res://assets/Fuentes/5x7.tres" type="DynamicFont" id=3]
-[ext_resource path="res://assets/Fuentes/5x7_48.tres" type="DynamicFont" id=4]
-[ext_resource path="res://BtnVolver.tscn" type="PackedScene" id=5]
-[ext_resource path="res://assets/Animations/AnimFadeIn.tres" type="Animation" id=6]
+[ext_resource type="Script" path="res://Controles.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/Background/background.png" id="2"]
+[ext_resource type="FontVariation" path="res://assets/Fuentes/5x7.tres" id="3"]
+[ext_resource type="FontVariation" path="res://assets/Fuentes/5x7_48.tres" id="4"]
+[ext_resource type="PackedScene" path="res://BtnVolver.tscn" id="5"]
+[ext_resource type="Animation" path="res://assets/Animations/AnimFadeIn.tres" id="6"]
 
 [node name="Controles" type="Control"]
 anchor_right = 1.0
 anchor_bottom = 1.0
-script = ExtResource( 1 )
+script = ExtResource("1")
 __meta__ = {
 "_edit_lock_": true,
-"_edit_vertical_guides_": [ 400.847 ]
+"_edit_vertical_guides_": [400.847]
 }
 
-[node name="8bitspace" type="Sprite" parent="."]
-position = Vector2( 400, 300 )
-texture = ExtResource( 2 )
+[node name="8bitspace" type="Sprite2D" parent="."]
+position = Vector2(400, 300)
+texture = ExtResource("2")
 __meta__ = {
 "_edit_lock_": true
 }
@@ -27,23 +27,24 @@ __meta__ = {
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-margin_left = -252.0
-margin_right = 252.0
-rect_min_size = Vector2( 300, 300 )
+offset_left = -252.0
+offset_right = 252.0
+custom_minimum_size = Vector2(300, 300)
 alignment = 1
 
 [node name="Label" type="Label" parent="Menu"]
-margin_right = 504.0
-margin_bottom = 298.0
+offset_right = 504.0
+offset_bottom = 298.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-custom_colors/font_color = Color( 1, 1, 1, 1 )
-custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
-custom_constants/shadow_offset_x = 4
-custom_constants/line_spacing = 0
-custom_constants/shadow_offset_y = 4
-custom_constants/shadow_as_outline = 8
-custom_fonts/font = ExtResource( 3 )
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/line_spacing = 0
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/shadow_outline_size = 8
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 72
 text = "Controles"
 align = 1
 valign = 1
@@ -52,66 +53,70 @@ clip_text = true
 max_lines_visible = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="Menu"]
-margin_top = 302.0
-margin_right = 504.0
-margin_bottom = 600.0
+offset_top = 302.0
+offset_right = 504.0
+offset_bottom = 600.0
 size_flags_vertical = 3
 alignment = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Menu/HBoxContainer"]
-margin_right = 504.0
-margin_bottom = 298.0
+offset_right = 504.0
+offset_bottom = 298.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 alignment = 1
 
 [node name="Label" type="Label" parent="Menu/HBoxContainer/VBoxContainer"]
-margin_top = 15.0
-margin_right = 504.0
-margin_bottom = 66.0
-custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
-custom_fonts/font = ExtResource( 4 )
+offset_top = 15.0
+offset_right = 504.0
+offset_bottom = 66.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 48
 text = "Avanzar: flecha arriba"
 align = 1
 
 [node name="Label2" type="Label" parent="Menu/HBoxContainer/VBoxContainer"]
-margin_top = 70.0
-margin_right = 504.0
-margin_bottom = 121.0
-custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
-custom_fonts/font = ExtResource( 4 )
+offset_top = 70.0
+offset_right = 504.0
+offset_bottom = 121.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 48
 text = "Girar: flechas laterales"
 align = 1
 
 [node name="Label3" type="Label" parent="Menu/HBoxContainer/VBoxContainer"]
-margin_top = 125.0
-margin_right = 504.0
-margin_bottom = 176.0
-custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
-custom_fonts/font = ExtResource( 4 )
+offset_top = 125.0
+offset_right = 504.0
+offset_bottom = 176.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 48
 text = "Disparar: Espacio"
 align = 1
 
 [node name="Label4" type="Label" parent="Menu/HBoxContainer/VBoxContainer"]
-margin_top = 180.0
-margin_right = 504.0
-margin_bottom = 231.0
-custom_fonts/font = ExtResource( 4 )
+offset_top = 180.0
+offset_right = 504.0
+offset_bottom = 231.0
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 48
 text = " "
 align = 1
 
-[node name="BtnVolver" parent="Menu/HBoxContainer/VBoxContainer" instance=ExtResource( 5 )]
-margin_top = 235.0
-margin_right = 504.0
-margin_bottom = 283.0
+[node name="BtnVolver" parent="Menu/HBoxContainer/VBoxContainer" instance=ExtResource("5")]
+offset_top = 235.0
+offset_right = 504.0
+offset_bottom = 283.0
 
 [node name="ColorRect" type="ColorRect" parent="."]
 visible = false
 anchor_right = 1.0
 anchor_bottom = 1.0
-color = Color( 0, 0, 0, 0 )
+color = Color(0, 0, 0, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ColorRect"]
-anims/FadeIn = ExtResource( 6 )
+anims/FadeIn = ExtResource("6")
 
 [connection signal="pressed" from="Menu/HBoxContainer/VBoxContainer/BtnVolver" to="." method="_on_BtnVolver_pressed"]

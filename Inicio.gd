@@ -15,20 +15,20 @@ func _ready():
 #	# Update game logic here.
 #	pass
 func _on_BtnControles_pressed():
-	get_tree().change_scene('res://Controles.tscn')
+	get_tree().change_scene_to_file('res://Controles.tscn')
 	pass # replace with function body
 
 
 func _on_BtnInicio_pressed():
-	get_tree().change_scene('res://Game.tscn')
+	get_tree().change_scene_to_file('res://Game.tscn')
 	pass # replace with function body
 
 func _on_BtnCreditos_pressed():
-	get_tree().change_scene('res://Credits.tscn')
+	get_tree().change_scene_to_file('res://Credits.tscn')
 	pass # replace with function body
 
 
 
 func _on_BtnVolver_pressed():
-	get_tree().change_scene('res://Inicio.tscn')
+	get_tree().change_scene_to_file('res://Inicio.tscn')
 	pass # replace with function body

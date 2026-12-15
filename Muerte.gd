@@ -1,4 +1,3 @@
-tool
 extends Control
 
 # class member variables go here, for example:
@@ -9,8 +8,7 @@ func _ready():
 	# Called when the node is added to the scene for the first time.
 	# Initialization here
 	randomize()
-	var i = rand_range(1,5)
-	print (int(i))
+	var i = randf_range(1,5)
 	get_node("haroldoDoCampos").set_visible(false)
 	get_node("neruda").set_visible(false)
 	get_node("symborska").set_visible(false)
@@ -42,7 +40,7 @@ func _ready():
 func _on_Timer_timeout():
 	var anim_actual = get_node("ColorRect/Anim")
 	anim_actual.play("Muerte dafeout")
-	yield(anim_actual, "animation_finished")
+	await anim_actual.animation_finished
 	#print("cambie de pantalla")
-	get_tree().change_scene('res://Inicio.tscn')
+	get_tree().change_scene_to_file('res://Inicio.tscn')
 	pass # replace with function body

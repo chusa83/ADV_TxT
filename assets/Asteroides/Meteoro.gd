@@ -18,27 +18,28 @@ const CONFIG = {
 	Meteoro.OCHO: [8, 9]
 }
 
-export(Meteoro) var meteoro = Meteoro.UNO
-export(float) var explode_force = 100
+@export var meteoro: Meteoro = Meteoro.UNO
+@export var explode_force: float = 100
 
 var radius
 
 func _ready():
 	# Called when the node is added to the scene for the first time.
 	# Initialization here
-	connect("explode", self, "_explode")
+	explode.connect(_explode, CONNECT_DEFERRED)
 	radius = (get_node("Estrofa").texture.get_height() /2) * get_node("Estrofa").scale
 	pass
 
 
 func _explode():
+	if is_queued_for_deletion():
+		return
 
 	var config = CONFIG[meteoro]
 	for i in range(1, config[1] + 1):
 		var offset_dir = PI * 2 / 3 * i
 		var resource = "Meteoro"+str(config[0])+"-"+str(i)+".tscn"
-		var pedazo = load("res://assets/Asteroides/Pedazos/" + resource).instance()
-		print(pedazo)
+		var pedazo = load("res://assets/Asteroides/Pedazos/" + resource).instantiate()
 		pedazo.position = position + radius.rotated(offset_dir)
 		pedazo.linear_velocity = linear_velocity + Vector2(explode_force, 0).rotated(offset_dir)
 		get_parent().add_child(pedazo)

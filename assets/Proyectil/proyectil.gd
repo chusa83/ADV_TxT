@@ -1,14 +1,14 @@
 extends RigidBody2D
  
-onready var viewport = get_viewport().get_visible_rect().size
-onready var lifetime = 1.5
+@onready var viewport = get_viewport().get_visible_rect().size
+@onready var lifetime = 1.5
 
 func _ready():
 	set_max_contacts_reported(1)
 	pass
 
 func _integrate_forces(state):
-	var size = $Sprite.texture.get_size() * $Sprite.scale
+	var size = $Sprite2D.texture.get_size() * $Sprite2D.scale
 	var trans = state.get_transform()
 	if (trans.origin.x < -size.x/2):
 		trans.origin.x += viewport.x + size.x

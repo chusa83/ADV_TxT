@@ -16,5 +16,5 @@ func _ready():
 #	pass
 
 func _on_BtnVolver_pressed():
-	get_tree().change_scene('res://Inicio.tscn')
+	get_tree().change_scene_to_file('res://Inicio.tscn')
 	pass # replace with function body

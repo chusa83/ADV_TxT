@@ -1,29 +1,29 @@
-[gd_scene load_steps=5 format=2]
+[gd_scene format=3]
 
-[ext_resource path="res://assets/Asteroides/Meteoro.gd" type="Script" id=1]
-[ext_resource path="res://assets/Asteroides/textos/estrofas/Estrofa 1.png" type="Texture" id=2]
+[ext_resource type="Script" path="res://assets/Asteroides/Meteoro.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/Asteroides/textos/estrofas/Estrofa 1.png" id="2"]
 
-[sub_resource type="PhysicsMaterial" id=2]
+[sub_resource type="PhysicsMaterial" id="2"]
 bounce = 1.0
 
-[sub_resource type="CapsuleShape2D" id=1]
+[sub_resource type="CapsuleShape2D" id="1"]
 radius = 37.2788
 height = 196.692
 
 [node name="Meteoro1" type="RigidBody2D"]
 collision_mask = 7
 mass = 2.0
-physics_material_override = SubResource( 2 )
+physics_material_override = SubResource("2")
 gravity_scale = 0.0
-linear_velocity = Vector2( -200, 0 )
+linear_velocity = Vector2(-200, 0)
 linear_damp = 0.0
-script = ExtResource( 1 )
-meteoro = null
+script = ExtResource("1")
+meteoro = 0
 
-[node name="Estrofa" type="Sprite" parent="."]
-texture = ExtResource( 2 )
+[node name="Estrofa" type="Sprite2D" parent="."]
+texture = ExtResource("2")
 
 [node name="Collision Estrofa1" type="CollisionShape2D" parent="."]
-position = Vector2( -4.30658, 0.78302 )
+position = Vector2(-4.30658, 0.78302)
 rotation = 1.5708
-shape = SubResource( 1 )
+shape = SubResource("1")
