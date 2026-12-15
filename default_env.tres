@@ -1,4 +1,4 @@
-[gd_resource type="Environment" format=3]
+[gd_resource type="Environment" format=3 uid="uid://b3v1xiocdcn7a"]
 
 [sub_resource type="Sky" id="1"]
 radiance_size = 4

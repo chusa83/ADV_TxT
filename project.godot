@@ -12,6 +12,7 @@ config_version=5
 
 config/name="TxT_Adv"
 run/main_scene="res://Inicio.tscn"
+config/features=PackedStringArray("4.8")
 config/icon="res://icon.png"
 
 [autoload]
@@ -25,8 +26,6 @@ window/size/viewport_width=1280
 window/size/viewport_height=720
 window/size/mode=2
 window/stretch/mode="canvas_items"
-window/stretch/aspect="keep"
-
 
 [layer_names]
 
@@ -45,4 +44,3 @@ window/stretch/aspect="keep"
 
 textures/canvas_textures/default_texture_filter=0
 environment/defaults/default_environment="res://default_env.tres"
-
