@@ -3,12 +3,14 @@ extends RigidBody2D
 
 const VOCALES = "aeiou"
 # Cápsula dibujada alrededor de la vocal: tamaño, color de relleno y borde tenue.
-const CAPSULA = Vector2(15, 19)  # impar, para que la letra (7x7 px) quede justo al centro
+const CAPSULA = Vector2(15, 19)  # impar, para que la letra quede justo al centro
 const COLOR_FONDO = Color(0.051, 0.055, 0.133)
 const COLOR_BORDE = Color(1, 1, 1, 0.3)
-# Con la fuente 5x7 a 24 px, el glifo de una minúscula (7x7 px) no queda en el
-# centro de su Label. Este ajuste (medido en pantalla) lo lleva a los píxeles -3..3.
-const AJUSTE_LETRA = Vector2(2, -1)
+# La fuente 5x7 a 16 px se dibuja a escala 1 (nítida) y sus minúsculas miden 5x5 px,
+# pero no quedan en el centro de su Label. Estos ajustes (medidos en pantalla) las
+# llevan a los píxeles -2..2. La "i" baja 1 px más para compensar el punto.
+const AJUSTE_LETRA = Vector2(1, 0)
+const AJUSTE_EXTRA = {"i": Vector2(0, 1)}
 
 @onready var viewport = get_viewport().get_visible_rect().size
 var lifetime = 1.5
@@ -19,7 +21,7 @@ func _ready():
 	letra.text = VOCALES[randi() % VOCALES.length()]
 	tamano = letra.get_minimum_size()
 	letra.size = tamano
-	letra.position = -tamano / 2 + AJUSTE_LETRA
+	letra.position = -tamano / 2 + AJUSTE_LETRA + AJUSTE_EXTRA.get(letra.text, Vector2.ZERO)
 
 func _draw():
 	var estilo = StyleBoxFlat.new()
