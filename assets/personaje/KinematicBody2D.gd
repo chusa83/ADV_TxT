@@ -32,7 +32,6 @@ func get_input():
 		if recarga <= 0 :
 			var disparo = proyectil.instantiate()
 			disparo.position = position + Vector2(60,0).rotated(rotation)
-			disparo.rotation = rotation
 			disparo.linear_velocity = Vector2(200,0).rotated(rotation)
 			get_parent().add_child(disparo)
 			recarga = .3
