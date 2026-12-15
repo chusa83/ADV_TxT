@@ -17,19 +17,21 @@ __meta__ = {
 }
 
 [node name="8bitspace" type="Sprite2D" parent="."]
-position = Vector2(400, 300)
+position = Vector2(640, 360)
 texture = ExtResource("2")
 __meta__ = {
 "_edit_lock_": true
 }
 
 [node name="Menu" type="VBoxContainer" parent="."]
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -600.0
-offset_top = 100.0
-offset_right = -200.0
-offset_bottom = 500.0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -200.0
+offset_right = 200.0
+offset_bottom = 200.0
 custom_minimum_size = Vector2(300, 300)
 alignment = 1
 

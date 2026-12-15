@@ -5,6 +5,7 @@ Juego que mezcla Asteroids y snake dentro de un poema. Los asteroides son estrof
 ## Estado actual
 
 - Motor: Godot 4.8 (migrado desde Godot 3.x en diciembre de 2026).
+- Resolución base: 1280x720 (16:9). La ventana arranca maximizada y se escala manteniendo la proporción; F11 o Alt+Enter alternan pantalla completa.
 - Implementado: nave con inercia y disparo, mapa que se envuelve en los bordes, estrofas que se rompen en versos, contador de letras básico, vidas y pantalla de muerte, menú, controles, bibliografía y créditos.
 - Pendiente: cola tipo snake, niveles ligados a los versos del poema destino, jefe final.
 

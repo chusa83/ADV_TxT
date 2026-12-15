@@ -17,7 +17,7 @@ __meta__ = {
 }
 
 [node name="8bitspace" type="Sprite2D" parent="."]
-position = Vector2(400, 300)
+position = Vector2(640, 360)
 texture = ExtResource("2")
 __meta__ = {
 "_edit_lock_": true

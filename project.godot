@@ -17,13 +17,15 @@ config/icon="res://icon.png"
 [autoload]
 
 Corpus="*res://Corpus.gd"
+Pantalla="*res://Pantalla.gd"
 
 [display]
 
-window/size/viewport_width=800
-window/size/viewport_height=600
-window/size/resizable=false
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=2
 window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
 
 
 [layer_names]
@@ -41,5 +43,6 @@ window/stretch/mode="canvas_items"
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 environment/defaults/default_environment="res://default_env.tres"
 
