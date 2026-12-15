@@ -8,7 +8,8 @@ extends Control
 func _ready():
 	# Called when the node is added to the scene for the first time.
 	# Initialization here
-	pass
+	if has_node("Version"):
+		$Version.text = "v" + ProjectSettings.get_setting("application/config/version")
 
 #func _process(delta):
 #	# Called every frame. Delta is time since last frame.
