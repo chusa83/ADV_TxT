@@ -1,118 +1,64 @@
-[gd_scene format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="Script" path="res://Inicio.gd" id="1"]
 [ext_resource type="Texture2D" path="res://assets/Background/background.png" id="2"]
 [ext_resource type="FontVariation" path="res://assets/Fuentes/5x7.tres" id="3"]
 [ext_resource type="FontVariation" path="res://assets/Fuentes/5x7_32.tres" id="4"]
 [ext_resource type="PackedScene" path="res://BtnVolver.tscn" id="5"]
-[ext_resource type="Animation" path="res://assets/Animations/AnimFadeIn.tres" id="6"]
 
-[node name="Inicio" type="Control"]
+[node name="Creditos" type="Control"]
+layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 script = ExtResource("1")
-__meta__ = {
-"_edit_lock_": true,
-"_edit_vertical_guides_": [400.847]
-}
 
 [node name="8bitspace" type="Sprite2D" parent="."]
 modulate = Color(0.542969, 0.542969, 0.542969, 1)
 position = Vector2(640, 360)
 texture = ExtResource("2")
-__meta__ = {
-"_edit_lock_": true
-}
 
-[node name="Menu" type="VBoxContainer" parent="."]
-anchor_left = 0.5
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -301.0
-offset_right = 301.0
-custom_minimum_size = Vector2(300, 300)
-alignment = 1
-
-[node name="Label" type="Label" parent="Menu"]
-offset_right = 602.0
-offset_bottom = 175.0
-clip_contents = true
-size_flags_horizontal = 3
-size_flags_vertical = 3
+[node name="Titulo" type="Label" parent="."]
+layout_mode = 0
+offset_top = 60.0
+offset_right = 1280.0
+offset_bottom = 150.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_offset_x = 4
-theme_override_constants/line_spacing = 0
 theme_override_constants/shadow_offset_y = 4
-theme_override_constants/shadow_outline_size = 8
 theme_override_fonts/font = ExtResource("3")
 theme_override_font_sizes/font_size = 72
 text = "Adv_TxT"
-align = 1
-valign = 1
-autowrap = true
-clip_text = true
-max_lines_visible = 1
+horizontal_alignment = 1
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Menu"]
-offset_top = 179.0
-offset_right = 602.0
+[node name="Texto" type="Label" parent="."]
+layout_mode = 0
+offset_top = 190.0
+offset_right = 1280.0
 offset_bottom = 600.0
-size_flags_vertical = 3
-alignment = 1
-
-[node name="VBoxContainer" type="VBoxContainer" parent="Menu/HBoxContainer"]
-offset_right = 602.0
-offset_bottom = 421.0
-size_flags_horizontal = 3
-size_flags_vertical = 3
-alignment = 1
-
-[node name="Label" type="Label" parent="Menu/HBoxContainer/VBoxContainer"]
-offset_right = 602.0
-offset_bottom = 71.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
 theme_override_fonts/font = ExtResource("4")
 theme_override_font_sizes/font_size = 32
 text = "Dirección:
-Alejandro Corredor"
-align = 1
+Alejandro Corredor
 
-[node name="Label2" type="Label" parent="Menu/HBoxContainer/VBoxContainer"]
-offset_top = 75.0
-offset_right = 602.0
-offset_bottom = 220.0
-theme_override_fonts/font = ExtResource("4")
-theme_override_font_sizes/font_size = 32
-text = "Programación:
+Programación:
 Alejandro Corredor Parra
 Nicolás
-Agar3s"
-align = 1
+Agar3s
 
-[node name="Label3" type="Label" parent="Menu/HBoxContainer/VBoxContainer"]
-offset_top = 224.0
-offset_right = 602.0
-offset_bottom = 369.0
-theme_override_fonts/font = ExtResource("4")
-theme_override_font_sizes/font_size = 32
-text = "Assets:
-Pen by Filippo Lessio from the Noun Project
+Assets:
+Pen by Filippo Lessio from the Noun Project"
+horizontal_alignment = 1
 
-"
-align = 1
+[node name="BtnVolver" parent="." instance=ExtResource("5")]
+layout_mode = 0
+offset_left = 490.0
+offset_top = 630.0
+offset_right = 790.0
+offset_bottom = 678.0
 
-[node name="BtnVolver" parent="Menu/HBoxContainer/VBoxContainer" instance=ExtResource("5")]
-offset_top = 373.0
-offset_right = 602.0
-offset_bottom = 421.0
-
-[node name="ColorRect" type="ColorRect" parent="."]
-visible = false
-anchor_right = 1.0
-anchor_bottom = 1.0
-color = Color(0, 0, 0, 0)
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="ColorRect"]
-anims/FadeIn = ExtResource("6")
-
-[connection signal="pressed" from="Menu/HBoxContainer/VBoxContainer/BtnVolver" to="." method="_on_BtnVolver_pressed"]
+[connection signal="pressed" from="BtnVolver" to="." method="_on_BtnVolver_pressed"]
