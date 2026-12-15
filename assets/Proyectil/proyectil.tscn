@@ -1,10 +1,26 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://assets/Proyectil/proyectil.gd" id="1"]
 [ext_resource type="FontVariation" path="res://assets/Fuentes/5x7.tres" id="2"]
 
+[sub_resource type="StyleBoxFlat" id="2"]
+content_margin_left = 7.0
+content_margin_top = 1.0
+content_margin_right = 7.0
+content_margin_bottom = 1.0
+bg_color = Color(0.051, 0.055, 0.133, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
 [sub_resource type="CircleShape2D" id="1"]
-radius = 10.0
+radius = 14.0
 
 [node name="proyectil" type="RigidBody2D"]
 collision_layer = 4
@@ -18,6 +34,9 @@ script = ExtResource("1")
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("2")
 theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("2")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("1")
