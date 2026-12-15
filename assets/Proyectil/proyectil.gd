@@ -2,8 +2,9 @@ extends RigidBody2D
 # Disparo: una vocal al azar que viaja en línea recta y rompe lo que toca.
 
 const VOCALES = "aeiou"
-# Cápsula dibujada alrededor de la vocal: tamaño, color de relleno y borde tenue.
-const CAPSULA = Vector2(15, 19)  # impar, para que la letra quede justo al centro
+# Círculo dibujado alrededor de la vocal: diámetro, color de relleno y borde tenue.
+# Un círculo no tiene orientación, así que no importa que el disparo no gire.
+const CIRCULO = Vector2(15, 15)  # impar, para que la letra quede justo al centro
 const COLOR_FONDO = Color(0.051, 0.055, 0.133)
 const COLOR_BORDE = Color(1, 1, 1, 0.3)
 # La fuente 5x7 a 16 px se dibuja a escala 1 (nítida) y sus minúsculas miden 5x5 px,
@@ -28,8 +29,8 @@ func _draw():
 	estilo.bg_color = COLOR_FONDO
 	estilo.border_color = COLOR_BORDE
 	estilo.set_border_width_all(1)
-	estilo.set_corner_radius_all(int(CAPSULA.x / 2))
-	draw_style_box(estilo, Rect2(-(CAPSULA - Vector2.ONE) / 2, CAPSULA))
+	estilo.set_corner_radius_all(int(CIRCULO.x / 2))
+	draw_style_box(estilo, Rect2(-(CIRCULO - Vector2.ONE) / 2, CIRCULO))
 
 func _integrate_forces(state):
 	var trans = state.get_transform()
