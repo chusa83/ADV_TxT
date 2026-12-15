@@ -1,5 +1,6 @@
 [gd_scene format=3]
 
+[ext_resource type="Theme" path="res://assets/Temas/menu.tres" id="tema"]
 [ext_resource type="Script" path="res://Controles.gd" id="1"]
 [ext_resource type="Texture2D" path="res://assets/Background/background.png" id="2"]
 [ext_resource type="FontVariation" path="res://assets/Fuentes/5x7.tres" id="3"]
@@ -8,6 +9,7 @@
 [ext_resource type="Animation" path="res://assets/Animations/AnimFadeIn.tres" id="6"]
 
 [node name="Controles" type="Control"]
+theme = ExtResource("tema")
 anchor_right = 1.0
 anchor_bottom = 1.0
 script = ExtResource("1")
