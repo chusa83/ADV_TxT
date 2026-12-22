@@ -28,6 +28,7 @@ func _ready():
 func _explode():
 	if is_queued_for_deletion():
 		return
+	Sonido.tocar("verso" if es_fragmento else "estrofa")
 	if es_fragmento:
 		var puntaje = get_tree().current_scene.get_node_or_null("UI/Label")
 		if puntaje:

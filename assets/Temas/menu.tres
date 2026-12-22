@@ -1,5 +1,41 @@
 [gd_resource type="Theme" format=3]
 
+[sub_resource type="Gradient" id="gris"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 0.75, 0.75, 0.75, 1)
+
+[sub_resource type="GradientTexture2D" id="tirador"]
+gradient = SubResource("gris")
+width = 12
+height = 32
+
+[sub_resource type="Gradient" id="blanco"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="tirador_activo"]
+gradient = SubResource("blanco")
+width = 18
+height = 40
+
+[sub_resource type="StyleBoxFlat" id="fondo"]
+content_margin_top = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.25, 0.25, 0.3, 1)
+
+[sub_resource type="StyleBoxFlat" id="lleno"]
+content_margin_top = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.75, 0.75, 0.75, 1)
+
+[sub_resource type="StyleBoxFlat" id="lleno_activo"]
+content_margin_top = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(1, 1, 1, 1)
+
 [resource]
+HSlider/icons/grabber = SubResource("tirador")
+HSlider/icons/grabber_highlight = SubResource("tirador_activo")
+HSlider/styles/grabber_area = SubResource("lleno")
+HSlider/styles/grabber_area_highlight = SubResource("lleno_activo")
+HSlider/styles/slider = SubResource("fondo")
 Label/colors/font_outline_color = Color(0.024, 0.027, 0.067, 1)
 Label/constants/outline_size = 4

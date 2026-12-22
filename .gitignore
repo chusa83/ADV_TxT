@@ -18,3 +18,9 @@ builds/
 # Sistema operativo
 .DS_Store
 Thumbs.db
+
+# Audio hecho con samples de Laniakea: su licencia no permite redistribuirlos.
+# El juego funciona sin él: suena solo Nova y no hay efectos.
+assets/audio/musica/kit/
+assets/audio/efectos/*
+!assets/audio/efectos/efectos.py

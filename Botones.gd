@@ -1,7 +1,8 @@
 extends Node
-# Subraya el texto de cualquier Button (con un Label dentro) al pasar el ratón o al tener el foco.
+# Subraya el texto de cualquier Button (con un Label dentro) al pasar el ratón o al tener el foco,
+# y le pone sonido.
 
-func _ready():
+func _enter_tree():  # en _ready ya sería tarde para los botones de la primera escena
 	get_tree().node_added.connect(_on_node_added)
 
 
@@ -10,13 +11,22 @@ func _on_node_added(n):
 		return
 	n.mouse_entered.connect(_marcar.bind(n, true))
 	n.mouse_exited.connect(_marcar.bind(n, false))
-	n.focus_entered.connect(n.queue_redraw)
+	n.focus_entered.connect(_enfocar.bind(n))
+	n.pressed.connect(Sonido.tocar.bind("pulsar"))
 	n.focus_exited.connect(n.queue_redraw)
 	n.draw.connect(_subrayar.bind(n))
 
 
 func _marcar(boton, encima):
 	boton.set_meta("encima", encima)
+	if encima:
+		Sonido.tocar("pasar")
+	boton.queue_redraw()
+
+
+func _enfocar(boton):
+	if not boton.get_meta("encima", false):  # con el ratón ya sonó al entrar
+		Sonido.tocar("pasar")
 	boton.queue_redraw()
 
 

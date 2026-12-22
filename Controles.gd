@@ -1,20 +1,13 @@
 extends Control
 
-# class member variables go here, for example:
-# var a = 2
-# var b = "textvar"
-#export(String) sceneToLoad
-
 func _ready():
-	# Called when the node is added to the scene for the first time.
-	# Initialization here
-	pass
+	for canal in Sonido.CANALES:
+		var deslizador = get_node("Menu/HBoxContainer/VBoxContainer/%s/Volumen" % canal)
+		deslizador.value = Sonido.volumen(canal)
+		deslizador.value_changed.connect(Sonido.cambiar_volumen.bind(canal))
+		if canal == "Efectos":
+			deslizador.value_changed.connect(func(_valor): Sonido.tocar("verso"))  # muestra del volumen
 
-#func _process(delta):
-#	# Called every frame. Delta is time since last frame.
-#	# Update game logic here.
-#	pass
 
 func _on_BtnVolver_pressed():
 	get_tree().change_scene_to_file('res://Inicio.tscn')
-	pass # replace with function body

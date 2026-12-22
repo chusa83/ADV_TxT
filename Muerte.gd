@@ -7,6 +7,7 @@ extends Control
 func _ready():
 	# Called when the node is added to the scene for the first time.
 	# Initialization here
+	Sonido.tocar("muerte")
 	randomize()
 	var i = randf_range(1,5)
 	get_node("haroldoDoCampos").set_visible(false)

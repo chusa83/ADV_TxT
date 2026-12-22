@@ -13,6 +13,7 @@ const ESTROFA = preload("res://assets/Asteroides/Estrofa.tscn")
 func _process(_delta):
 	if get_child_count() == 0 and is_instance_valid(jugador):
 		level += 1
+		Sonido.tocar("oleada")
 		var avoid = jugador.position
 		var viewport = get_viewport().get_visible_rect().size
 		for i in range(level*meteorospornivel):

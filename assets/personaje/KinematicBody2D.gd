@@ -36,6 +36,7 @@ func get_input():
 			disparo.linear_velocity = Vector2(200,0).rotated(rotation)
 			get_parent().add_child(disparo)
 			recarga = .3
+			Sonido.tocar("disparo")
 
 #universo de rosquilla
 func _envolver_pantalla():
@@ -54,6 +55,7 @@ func _envolver_pantalla():
 func _on_Area2D_body_shape_entered(_body_rid, body, _body_shape, _area_shape):
 	if invul <= 0:
 		lives -= 1
+		Sonido.tocar("colision")
 		invul = invul_time
 		# Rebote: la nave sale en dirección contraria a la estrofa, a velocidad moderada.
 		var direccion = (global_position - body.global_position).normalized()

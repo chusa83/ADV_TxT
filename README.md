@@ -17,6 +17,8 @@ Juego que mezcla Asteroids y snake dentro de un poema. Los asteroides son estrof
 - `assets/Asteroides/textos/estrofas.csv`: las estrofas y sus datos bibliográficos (ver abajo).
 - `Corpus.gd`: autoload que lee el CSV; lo usan la partida y `Bibliografia.tscn`.
 - `assets/Asteroides/textos/Poema ADV_TxT.txt`: poema destino.
+- `Musica.gd`: autoload de la música: Mist City en los menús y Nova en la partida, con capas que reaccionan al número de textos y a las vidas. Las capas (`assets/audio/musica/kit/`) usan samples de Laniakea Sounds y no están en el repositorio; sin ellas suena solo Nova.
+- `Sonido.gd`: autoload de los efectos y del volumen de música y efectos, que se ajusta en Controles y se guarda en `user://ajustes.cfg`. Los efectos (`assets/audio/efectos/`) también salen del kit de Laniakea y no están en el repositorio.
 - `assets/personaje/`, `assets/Proyectil/`: nave y disparo. Los `.xcf` son los originales de GIMP.
 
 ## Agregar estrofas

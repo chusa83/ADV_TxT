@@ -98,14 +98,37 @@ theme_override_font_sizes/font_size = 48
 text = "Disparar: Espacio"
 align = 1
 
-[node name="Label4" type="Label" parent="Menu/HBoxContainer/VBoxContainer"]
-offset_top = 180.0
-offset_right = 504.0
-offset_bottom = 231.0
+[node name="Musica" type="HBoxContainer" parent="Menu/HBoxContainer/VBoxContainer"]
+
+[node name="Label" type="Label" parent="Menu/HBoxContainer/VBoxContainer/Musica"]
+custom_minimum_size = Vector2(220, 0)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4")
 theme_override_font_sizes/font_size = 48
-text = " "
-align = 1
+text = "Música"
+
+[node name="Volumen" type="HSlider" parent="Menu/HBoxContainer/VBoxContainer/Musica"]
+custom_minimum_size = Vector2(300, 0)
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.1
+
+[node name="Efectos" type="HBoxContainer" parent="Menu/HBoxContainer/VBoxContainer"]
+
+[node name="Label" type="Label" parent="Menu/HBoxContainer/VBoxContainer/Efectos"]
+custom_minimum_size = Vector2(220, 0)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 48
+text = "Efectos"
+
+[node name="Volumen" type="HSlider" parent="Menu/HBoxContainer/VBoxContainer/Efectos"]
+custom_minimum_size = Vector2(300, 0)
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.1
 
 [node name="BtnVolver" parent="Menu/HBoxContainer/VBoxContainer" instance=ExtResource("5")]
 offset_top = 235.0
