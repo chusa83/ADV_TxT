@@ -4,3 +4,4 @@ extends "res://PantallaMenu.gd"
 func _ready():
 	for estrofa in Corpus.estrofas:
 		agregar(estrofa["autor"], Corpus.referencia(estrofa))
+	Botones.enfocar($BtnVolver)

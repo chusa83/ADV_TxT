@@ -33,7 +33,10 @@ content_margin_top = 6.0
 content_margin_bottom = 6.0
 bg_color = Color(1, 1, 1, 1)
 
+[sub_resource type="StyleBoxEmpty" id="sin_marco"]
+
 [resource]
+Button/styles/focus = SubResource("sin_marco")
 HSlider/icons/grabber = SubResource("tirador")
 HSlider/icons/grabber_highlight = SubResource("tirador_activo")
 HSlider/styles/grabber_area = SubResource("lleno")

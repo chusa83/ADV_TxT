@@ -15,6 +15,7 @@ var rotation_dir = 0
 var lives = 3
 var invul = 0
 var invul_time = .4
+var velocidad_disparo = 600  # se suma a la de la nave, para que el disparo siempre se aleje de ella
 var rebote = 180  # velocidad con que la nave sale despedida al chocar
 
 #movimiento
@@ -33,7 +34,7 @@ func get_input():
 		if recarga <= 0 :
 			var disparo = proyectil.instantiate()
 			disparo.position = position + Vector2(60,0).rotated(rotation)
-			disparo.linear_velocity = Vector2(200,0).rotated(rotation)
+			disparo.linear_velocity = Vector2(velocidad_disparo,0).rotated(rotation) + current_velocity
 			get_parent().add_child(disparo)
 			recarga = .3
 			Sonido.tocar("disparo")

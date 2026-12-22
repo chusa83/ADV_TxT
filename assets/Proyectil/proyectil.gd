@@ -1,6 +1,7 @@
 extends RigidBody2D
 # Disparo: una vocal al azar que viaja en línea recta y rompe lo que toca.
 
+const IMPACTO = preload("res://assets/Impacto/impacto.gd")
 const VOCALES = "aeiou"
 # Círculo dibujado alrededor de la vocal: diámetro, color de relleno y borde tenue.
 # Un círculo no tiene orientación, así que no importa que el disparo no gire.
@@ -14,7 +15,7 @@ const AJUSTE_LETRA = Vector2(1, 0)
 const AJUSTE_EXTRA = {"i": Vector2(0, 1)}
 
 @onready var viewport = get_viewport().get_visible_rect().size
-var lifetime = 1.5
+var lifetime = 0.9
 var tamano = Vector2.ZERO
 
 func _ready():
@@ -33,6 +34,8 @@ func _draw():
 	draw_style_box(estilo, Rect2(-(CIRCULO - Vector2.ONE) / 2, CIRCULO))
 
 func _integrate_forces(state):
+	if is_queued_for_deletion():
+		return
 	var trans = state.get_transform()
 	if (trans.origin.x < -tamano.x/2):
 		trans.origin.x += viewport.x + tamano.x
@@ -48,7 +51,15 @@ func _integrate_forces(state):
 		var contact = state.get_contact_collider_object(i)
 		if contact and contact.get_script() and contact.get_script().has_script_signal("explode"):
 			contact.emit_signal("explode")
+			_impacto(contact, state.get_contact_collider_position(i))
 			queue_free()
+			return
+
+func _impacto(estrofa, donde):
+	var efecto = IMPACTO.new()
+	efecto.position = donde
+	efecto.fuerza = 1.0 if estrofa.es_fragmento else 1.6
+	get_parent().add_child.call_deferred(efecto)
 
 func _process(delta):
 	lifetime -= delta

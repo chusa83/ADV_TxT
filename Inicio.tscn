@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" path="res://assets/Background/background.png" id="2"]
 [ext_resource type="Script" path="res://BtnInicio.gd" id="4"]
 [ext_resource type="Animation" path="res://assets/Animations/AnimFadeIn.tres" id="6"]
+[ext_resource type="Material" path="res://assets/Background/cielo.tres" id="cielo"]
 
 [node name="Inicio" type="Control"]
 theme = ExtResource("tema")
@@ -18,6 +19,7 @@ __meta__ = {
 
 [node name="8bitspace" type="Sprite2D" parent="."]
 position = Vector2(640, 360)
+material = ExtResource("cielo")
 texture = ExtResource("2")
 __meta__ = {
 "_edit_lock_": true

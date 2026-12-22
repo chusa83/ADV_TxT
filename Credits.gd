@@ -9,3 +9,4 @@ func _ready():
 	agregar("Fuente", "5x7 Pixel Monospace by jayiscool (CC BY-SA 3.0)")
 	agregar("Uso de IA", "Parte del código y la migración a Godot 4 se hicieron con asistencia de Claude, un modelo de IA de Anthropic. La idea, el diseño, el poema y la selección de estrofas son de los autores.")
 	agregar("Versión", ProjectSettings.get_setting("application/config/version"))
+	Botones.enfocar($BtnVolver)

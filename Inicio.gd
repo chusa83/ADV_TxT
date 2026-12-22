@@ -9,6 +9,10 @@ extends Control
 #	# Called every frame. Delta is time since last frame.
 #	# Update game logic here.
 #	pass
+func _ready():
+	Botones.enfocar($Menu/HBoxContainer/VBoxContainer/BtnInicio)
+
+
 func _on_BtnControles_pressed():
 	get_tree().change_scene_to_file('res://Controles.tscn')
 	pass # replace with function body

@@ -6,6 +6,7 @@ func _ready():
 	agregar("Disparar", "Espacio")
 	agregar("Música", _deslizador("Musica"))
 	agregar("Efectos", _deslizador("Efectos"))
+	Botones.enfocar(datos.get_node("Musica"))
 
 
 func _deslizador(canal):

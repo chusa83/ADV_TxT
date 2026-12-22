@@ -4,6 +4,7 @@
 [ext_resource type="Script" path="res://PantallaMenu.gd" id="guion"]
 [ext_resource type="Texture2D" path="res://assets/Background/background.png" id="fondo"]
 [ext_resource type="PackedScene" path="res://BtnVolver.tscn" id="volver"]
+[ext_resource type="Material" path="res://assets/Background/cielo.tres" id="cielo"]
 
 [node name="PantallaMenu" type="Control"]
 layout_mode = 3
@@ -15,6 +16,7 @@ script = ExtResource("guion")
 
 [node name="Fondo" type="Sprite2D" parent="."]
 position = Vector2(640, 360)
+material = ExtResource("cielo")
 texture = ExtResource("fondo")
 
 [node name="Titulo" type="Label" parent="."]
