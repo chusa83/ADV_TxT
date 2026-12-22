@@ -4,4 +4,4 @@
 
 [resource]
 shader = ExtResource("1")
-shader_parameter/intensidad = 0.4
+shader_parameter/intensidad = 0.25
