@@ -6,7 +6,7 @@
 [ext_resource type="FontVariation" path="res://assets/Fuentes/5x7_48.tres" id="4"]
 [ext_resource type="Script" path="res://puntaje.gd" id="5"]
 [ext_resource type="Script" path="res://level.gd" id="6"]
-[ext_resource type="Material" path="res://assets/Background/cielo.tres" id="cielo"]
+[ext_resource type="Material" path="res://assets/Background/cielo_partida.tres" id="cielo"]
 
 [node name="Game" type="Node2D"]
 script = ExtResource("1")
