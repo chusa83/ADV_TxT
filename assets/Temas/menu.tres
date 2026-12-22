@@ -1,5 +1,7 @@
 [gd_resource type="Theme" format=3]
 
+[ext_resource type="FontVariation" path="res://assets/Fuentes/5x7.tres" id="fuente"]
+
 [sub_resource type="Gradient" id="gris"]
 colors = PackedColorArray(0.75, 0.75, 0.75, 1, 0.75, 0.75, 0.75, 1)
 
@@ -37,5 +39,20 @@ HSlider/icons/grabber_highlight = SubResource("tirador_activo")
 HSlider/styles/grabber_area = SubResource("lleno")
 HSlider/styles/grabber_area_highlight = SubResource("lleno_activo")
 HSlider/styles/slider = SubResource("fondo")
+Etiqueta/base_type = &"Label"
+Etiqueta/colors/font_color = Color(0.65, 0.65, 0.72, 1)
 Label/colors/font_outline_color = Color(0.024, 0.027, 0.067, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0, 1)
 Label/constants/outline_size = 4
+Label/constants/shadow_offset_x = 2
+Label/constants/shadow_offset_y = 2
+Label/font_sizes/font_size = 32
+Label/fonts/font = ExtResource("fuente")
+Opcion/base_type = &"Label"
+Opcion/constants/shadow_offset_x = 4
+Opcion/constants/shadow_offset_y = 4
+Opcion/font_sizes/font_size = 48
+Titulo/base_type = &"Label"
+Titulo/constants/shadow_offset_x = 4
+Titulo/constants/shadow_offset_y = 4
+Titulo/font_sizes/font_size = 64

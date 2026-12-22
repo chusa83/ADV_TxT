@@ -3,9 +3,7 @@
 [ext_resource type="Theme" path="res://assets/Temas/menu.tres" id="tema"]
 [ext_resource type="Script" path="res://Inicio.gd" id="1"]
 [ext_resource type="Texture2D" path="res://assets/Background/background.png" id="2"]
-[ext_resource type="FontVariation" path="res://assets/Fuentes/5x7.tres" id="3"]
 [ext_resource type="Script" path="res://BtnInicio.gd" id="4"]
-[ext_resource type="FontVariation" path="res://assets/Fuentes/5x7_48.tres" id="5"]
 [ext_resource type="Animation" path="res://assets/Animations/AnimFadeIn.tres" id="6"]
 
 [node name="Inicio" type="Control"]
@@ -38,19 +36,12 @@ custom_minimum_size = Vector2(300, 300)
 alignment = 1
 
 [node name="Label" type="Label" parent="Menu"]
+theme_type_variation = &"Titulo"
 offset_right = 400.0
 offset_bottom = 198.0
 clip_contents = true
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_constants/shadow_offset_x = 4
-theme_override_constants/line_spacing = 0
-theme_override_constants/shadow_offset_y = 4
-theme_override_constants/shadow_outline_size = 8
-theme_override_fonts/font = ExtResource("3")
-theme_override_font_sizes/font_size = 72
 text = "Adv_TxT"
 align = 1
 valign = 1
@@ -85,6 +76,7 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="Menu/HBoxContainer/VBoxContainer/BtnInicio"]
+theme_type_variation = &"Opcion"
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -93,12 +85,6 @@ offset_left = -63.0
 offset_top = -26.0
 offset_right = 63.0
 offset_bottom = 25.0
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_constants/shadow_offset_x = 4
-theme_override_constants/shadow_offset_y = 4
-theme_override_constants/shadow_outline_size = 8
-theme_override_fonts/font = ExtResource("5")
-theme_override_font_sizes/font_size = 48
 text = "Inicio"
 align = 1
 valign = 1
@@ -115,6 +101,7 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="Menu/HBoxContainer/VBoxContainer/BtnControles"]
+theme_type_variation = &"Opcion"
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -123,12 +110,6 @@ offset_left = -95.0
 offset_top = -26.0
 offset_right = 94.0
 offset_bottom = 25.0
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_constants/shadow_offset_x = 4
-theme_override_constants/shadow_offset_y = 4
-theme_override_constants/shadow_outline_size = 8
-theme_override_fonts/font = ExtResource("5")
-theme_override_font_sizes/font_size = 48
 text = "Controles"
 align = 1
 valign = 1
@@ -145,6 +126,7 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="Menu/HBoxContainer/VBoxContainer/BtnBibliografia"]
+theme_type_variation = &"Opcion"
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -153,12 +135,6 @@ offset_left = -140.0
 offset_top = -26.0
 offset_right = 140.0
 offset_bottom = 25.0
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_constants/shadow_offset_x = 4
-theme_override_constants/shadow_offset_y = 4
-theme_override_constants/shadow_outline_size = 8
-theme_override_fonts/font = ExtResource("5")
-theme_override_font_sizes/font_size = 48
 text = "Bibliografía"
 align = 1
 valign = 1
@@ -175,6 +151,7 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="Menu/HBoxContainer/VBoxContainer/BtnControles2"]
+theme_type_variation = &"Opcion"
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -183,12 +160,6 @@ offset_left = -95.0
 offset_top = -26.0
 offset_right = 94.0
 offset_bottom = 25.0
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_constants/shadow_offset_x = 4
-theme_override_constants/shadow_offset_y = 4
-theme_override_constants/shadow_outline_size = 8
-theme_override_fonts/font = ExtResource("5")
-theme_override_font_sizes/font_size = 48
 text = "Créditos"
 align = 1
 valign = 1

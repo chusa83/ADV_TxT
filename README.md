@@ -12,6 +12,7 @@ Juego que mezcla Asteroids y snake dentro de un poema. Los asteroides son estrof
 ## Estructura
 
 - `Inicio.tscn`: escena principal (menú).
+- `PantallaMenu.tscn`: plantilla de Controles, Bibliografía y Créditos (título, panel en dos columnas y Volver). Los tamaños y colores están en `assets/Temas/menu.tres`: título 64, opciones 48 y texto 32.
 - `Game.tscn`, `level.gd`: partida y generación de estrofas.
 - `assets/Asteroides/Estrofa.tscn`, `estrofa.gd`: estrofa que flota como asteroide y se rompe en sus versos.
 - `assets/Asteroides/textos/estrofas.csv`: las estrofas y sus datos bibliográficos (ver abajo).

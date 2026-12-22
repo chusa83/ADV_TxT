@@ -21,8 +21,8 @@ func _ready():
 		estrofas.append(estrofa)
 
 func referencia(estrofa):
-	# Ejemplo: Alejandra Pizarnik. «Formas». Los trabajos y las noches, 1965.
-	var partes = [estrofa["autor"]]
+	# Sin el autor. Ejemplo: «Formas». Los trabajos y las noches, 1965.
+	var partes = []
 	if estrofa["titulo"] != "":
 		partes.append("«%s»" % estrofa["titulo"])
 	var obra = estrofa["obra"]
